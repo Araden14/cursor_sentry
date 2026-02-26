@@ -1,0 +1,41 @@
+{
+  "name": "ai-code-trace",
+  "version": "1.0.0",
+  "description": "Track and visualize AI-generated code in your projects using the Agent Trace specification",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "ai-code-trace": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "dashboard": "node dist/cli.js dashboard",
+    "test": "node --test dist/**/*.test.js"
+  },
+  "keywords": [
+    "agent-trace",
+    "ai",
+    "code-attribution",
+    "genai",
+    "tracing",
+    "git-hooks"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:63539/git/Araden14/cursor_sentry"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.1",
+    "typescript": "^5.9.3"
+  }
+}
